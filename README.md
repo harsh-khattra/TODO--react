@@ -1,16 +1,23 @@
-# React + Vite
+# React + Mobx+ Formik
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional Todo List Application built using React, MobX, and Formik, with user authentication and persistent storage using Browser Storage (indexedDB & sessionStorage).
+This app allows users to sign up, log in, manage their own todos, and organize tasks using drag-and-drop functionality.
+#Features
+-User Signup & Login
+-Separate todos for each user
+-Persistent storage using Browser Storage
+-Add new tasks
+-Edit existing tasks
+-Delete tasks
+-Start Date & End Date support
+-Mark tasks as completed
+-Drag & Drop to reorder tasks
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#Tech Stack
+-React
+-MobX (State Management)
+-Formik (Form Handling)
+-indexedDB (Todo persistence)
+-sessionStorage (User session management)
+-HTML5 Drag & Drop API
+-CSS
