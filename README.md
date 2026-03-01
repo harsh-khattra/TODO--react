@@ -2,6 +2,7 @@
 
 A fully functional Todo List Application built using React, MobX, and Formik, with user authentication and persistent storage using Browser Storage (indexedDB & sessionStorage).
 This app allows users to sign up, log in, manage their own todos, and organize tasks using drag-and-drop functionality.
+
 #Features
 -User Signup & Login
 -Separate todos for each user
